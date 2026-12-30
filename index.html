@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Download BadgerMusic for Android. Play music on your phone and from your paired BadgerServer.">
+<title>Install BadgerMusic for Android</title>
+<link rel="icon" href="badger-mark.png">
+<style>
+:root { color-scheme: dark; font: 100%/1.65 system-ui, sans-serif; background: #090b12; color: #f4f5f9; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 64rem; margin: auto; padding: clamp(1.2rem, 5vw, 4rem); }
+.hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; padding-block: 1rem 2.5rem; }
+.brand { width: 4.5rem; height: 4.5rem; object-fit: contain; }
+h1 { font-size: clamp(2.7rem, 8vw, 4.9rem); line-height: 1.02; letter-spacing: -.055em; margin: .15em 0; }
+h2 { margin: 0 0 .35rem; font-size: 1.45rem; }
+p { margin: .55rem 0; max-width: 54ch; }
+a { color: #61eadf; text-underline-offset: .2em; }
+a:focus-visible { outline: 2px solid #ffc066; outline-offset: 4px; }
+.description { font-size: 1.15rem; }
+.download { display: inline-flex; align-items: center; min-height: 3rem; padding: .65rem 1.2rem; margin-top: 1rem; border-radius: .7rem; background: #29e5d6; color: #00201e; font-weight: 750; text-decoration: none; }
+.download:hover { background: #85f7ed; }
+.details, figcaption { color: #bfc7d8; font-size: .93rem; }
+figure { margin: 0; background: #161b29; padding: 1.1rem; border: 1px solid #333e54; border-radius: 1rem; text-align: center; }
+figure img { display: block; width: 12.5rem; max-width: 100%; height: auto; margin-inline: auto; border-radius: .3rem; }
+figcaption { max-width: 15rem; margin-top: .7rem; }
+section { border-top: 1px solid #333e54; padding: 1.35rem 0; }
+ol { margin: .35rem 0 0; padding-left: 1.5rem; }
+li { margin-bottom: .4rem; }
+@media (max-width: 40rem) { .hero { grid-template-columns: 1fr; } figure { justify-self: start; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div>
+      <img class="brand" src="badger-mark.png" alt="Badger Studios">
+      <h1>BadgerMusic</h1>
+      <p class="description">Play music on your phone or stream from a BadgerServer you’ve paired with.</p>
+      <a class="download" href="https://github.com/Roxor11/BadgerMusic-downloads/releases/latest/download/BadgerMusic.apk">Download BadgerMusic APK</a>
+      <p class="details">Android 10 or later · Version 0.6.0</p>
+    </div>
+    <figure>
+      <a href="install-qr.png" aria-label="Open the BadgerMusic installation QR code"><img src="install-qr.png" width="492" height="492" alt="QR code for this download page"></a>
+      <figcaption>Scan with your Android phone’s camera to open this page.</figcaption>
+    </figure>
+  </header>
+  <section aria-labelledby="install">
+    <h2 id="install">Install on Android</h2>
+    <ol>
+      <li>Tap <strong>Download BadgerMusic APK</strong> and open the downloaded file.</li>
+      <li>If prompted, allow installs from the browser or Files app you used. Return to the installer and tap <strong>Install</strong>.</li>
+      <li>Open BadgerMusic and grant music access to play audio stored on your phone.</li>
+    </ol>
+  </section>
+  <section aria-labelledby="server">
+    <h2 id="server">Add a BadgerServer</h2>
+    <p>Ask your server administrator for a BadgerMusic invite. In BadgerMusic, open <strong>Server → Scan QR</strong> and scan the invite. Tick the libraries you want to see in Library.</p>
+  </section>
+  <footer><a href="https://github.com/Roxor11/BadgerMusic-downloads/releases/latest">Release notes and APK checksum</a></footer>
+</main>
+</body>
+</html>
